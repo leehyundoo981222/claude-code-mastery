@@ -1,0 +1,8 @@
+{
+  "outputStyle": "Beginner Friendly",
+  "permissions": {
+    "allow": [
+      "Bash"
+    ]
+  }
+}
